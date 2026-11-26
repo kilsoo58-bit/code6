@@ -4,3 +4,4 @@ streamlit-folium
 networkx
 geopy
 requests
+streamlit-searchbox
